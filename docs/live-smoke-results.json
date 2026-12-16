@@ -1,0 +1,17 @@
+{
+  "checks": [
+    "frontend HTTP 200",
+    "register through Next.js proxy",
+    "session cookie forwarded",
+    "profile + FBEOD program",
+    "workout persistence + actual log analytics",
+    "progression",
+    "cited fallback",
+    "private export",
+    "local model and WASM assets HTTP 200 (not inference)",
+    "live Europe PMC metadata retrieval",
+    "temporary account and test records removed"
+  ],
+  "browser_ui_tested": false,
+  "camera_inference_tested": false
+}

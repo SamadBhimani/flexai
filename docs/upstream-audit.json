@@ -1,0 +1,445 @@
+{
+  "repository": "https://github.com/AhmedAly0/AI-Virtual-Coach",
+  "commit": "7832af67327a0f4b6332c5d1635a120c463453a6",
+  "license_files": [],
+  "models": [
+    {
+      "path": "src/models/assessment_models/front_37feat/Bulgarian_split_squat_best.keras",
+      "bytes": 674450,
+      "sha256": "d56e25bd589a2a5373e60d2ca7a1010ac1c20d1fb2251f911c8955ad6d2d5a19",
+      "architecture": "Functional",
+      "input_shapes": [
+        [
+          null,
+          50,
+          37
+        ]
+      ]
+    },
+    {
+      "path": "src/models/assessment_models/front_37feat/Calf_raises_best.keras",
+      "bytes": 674458,
+      "sha256": "72f46717cf3ddb6e8f3e41ebbabe8b1557d27e96525f6e4080869345273717cb",
+      "architecture": "Functional",
+      "input_shapes": [
+        [
+          null,
+          50,
+          37
+        ]
+      ]
+    },
+    {
+      "path": "src/models/assessment_models/front_37feat/Deadlift_best.keras",
+      "bytes": 674455,
+      "sha256": "315dd3c0c30c69b46e9702b74a553cc955f3e2373252a1075f25d8a6f49ad878",
+      "architecture": "Functional",
+      "input_shapes": [
+        [
+          null,
+          50,
+          37
+        ]
+      ]
+    },
+    {
+      "path": "src/models/assessment_models/front_37feat/Dumbbell_shoulder_press_best.keras",
+      "bytes": 674470,
+      "sha256": "d3865878986fc479ec29be22145d1f1ce4fa2c7e498f8fbb0c8e7cf2619655ea",
+      "architecture": "Functional",
+      "input_shapes": [
+        [
+          null,
+          50,
+          37
+        ]
+      ]
+    },
+    {
+      "path": "src/models/assessment_models/front_37feat/EZ_Bar_Curls_best.keras",
+      "bytes": 674459,
+      "sha256": "1fc745c2fb94f90b3d561cc22e656ab44eda47d4ba298657158a57cbd92cb7ff",
+      "architecture": "Functional",
+      "input_shapes": [
+        [
+          null,
+          50,
+          37
+        ]
+      ]
+    },
+    {
+      "path": "src/models/assessment_models/front_37feat/Hummer_curls_best.keras",
+      "bytes": 674465,
+      "sha256": "767dee3c276dbe0eb2ed9d5e7d62cbdfd49414ac3c1b54d7f9e5e52d1b1a43f5",
+      "architecture": "Functional",
+      "input_shapes": [
+        [
+          null,
+          50,
+          37
+        ]
+      ]
+    },
+    {
+      "path": "src/models/assessment_models/front_37feat/Inclined_Dumbbell_Bench_Press_best.keras",
+      "bytes": 674482,
+      "sha256": "688d4210a0b663d74e985dfe597b5059a7c646d50ee90618cc22ea7d98c704c3",
+      "architecture": "Functional",
+      "input_shapes": [
+        [
+          null,
+          50,
+          37
+        ]
+      ]
+    },
+    {
+      "path": "src/models/assessment_models/front_37feat/Lateral_Raises_best.keras",
+      "bytes": 674467,
+      "sha256": "3ea8c9598efa25cb2d2d0470fe368b7eb6e2bb5e6688e9c68c4e301fecadcc08",
+      "architecture": "Functional",
+      "input_shapes": [
+        [
+          null,
+          50,
+          37
+        ]
+      ]
+    },
+    {
+      "path": "src/models/assessment_models/front_37feat/Overhead_Triceps_Extension_best.keras",
+      "bytes": 674479,
+      "sha256": "cccf7448e0158638493f8c941cc23423a8bffba9feda3a2854dab475d5ee2983",
+      "architecture": "Functional",
+      "input_shapes": [
+        [
+          null,
+          50,
+          37
+        ]
+      ]
+    },
+    {
+      "path": "src/models/assessment_models/front_37feat/Rows_best.keras",
+      "bytes": 674457,
+      "sha256": "b440fb10fdf224fcab420d49f0cb6863b5380358c516cbac0875431c94404277",
+      "architecture": "Functional",
+      "input_shapes": [
+        [
+          null,
+          50,
+          37
+        ]
+      ]
+    },
+    {
+      "path": "src/models/assessment_models/front_37feat/Seated_biceps_curls_best.keras",
+      "bytes": 674478,
+      "sha256": "e5476d999b732d31caad5244947514e3bb69346b9c5bb90ab5946445069f42ec",
+      "architecture": "Functional",
+      "input_shapes": [
+        [
+          null,
+          50,
+          37
+        ]
+      ]
+    },
+    {
+      "path": "src/models/assessment_models/front_37feat/Shrugs_best.keras",
+      "bytes": 674465,
+      "sha256": "bb5bff0d2aee79ba268fc244092f12c3a3009580fd6c28068a7213b36ac82bd5",
+      "architecture": "Functional",
+      "input_shapes": [
+        [
+          null,
+          50,
+          37
+        ]
+      ]
+    },
+    {
+      "path": "src/models/assessment_models/front_37feat/Standing_Dumbbell_Front_Raises_best.keras",
+      "bytes": 674489,
+      "sha256": "9a1b9b6b8e387c2795197a1b6005389c1fc783d492598df47202cb390ed99fcd",
+      "architecture": "Functional",
+      "input_shapes": [
+        [
+          null,
+          50,
+          37
+        ]
+      ]
+    },
+    {
+      "path": "src/models/assessment_models/front_37feat/Triceps_Kickbacks_best.keras",
+      "bytes": 674476,
+      "sha256": "572c0f945e7532f15dcb68919137aa1901ad44b8a72ea563d0cf987c9f051c39",
+      "architecture": "Functional",
+      "input_shapes": [
+        [
+          null,
+          50,
+          37
+        ]
+      ]
+    },
+    {
+      "path": "src/models/assessment_models/front_37feat/Weighted_Sqauts_best.keras",
+      "bytes": 674474,
+      "sha256": "86e419213a5221ddb64cfa3dd7c91f30bb772d281b758c7e50850cc5fa69bd9a",
+      "architecture": "Functional",
+      "input_shapes": [
+        [
+          null,
+          50,
+          37
+        ]
+      ]
+    },
+    {
+      "path": "src/models/assessment_models/side_37feat/Bulgarian_split_squat_best.keras",
+      "bytes": 674450,
+      "sha256": "072ed1bf4d176b3d164a40cac51d07ef69cc3e29e6cc082814025d2428c0c639",
+      "architecture": "Functional",
+      "input_shapes": [
+        [
+          null,
+          50,
+          37
+        ]
+      ]
+    },
+    {
+      "path": "src/models/assessment_models/side_37feat/Calf_raises_best.keras",
+      "bytes": 674458,
+      "sha256": "8ea9d384e86cb52536dc7dbb05e78a6c926ada98a3c6fdb866533e02e10ffb57",
+      "architecture": "Functional",
+      "input_shapes": [
+        [
+          null,
+          50,
+          37
+        ]
+      ]
+    },
+    {
+      "path": "src/models/assessment_models/side_37feat/Deadlift_best.keras",
+      "bytes": 674455,
+      "sha256": "a9f1fe33f271815687b668fffc30ffa4b8fcb4cc365756c863db710852226c90",
+      "architecture": "Functional",
+      "input_shapes": [
+        [
+          null,
+          50,
+          37
+        ]
+      ]
+    },
+    {
+      "path": "src/models/assessment_models/side_37feat/Dumbbell_shoulder_press_best.keras",
+      "bytes": 674470,
+      "sha256": "7238628a195ae6602bffd48a4d7e4a76eda4840c420d2e7a0fdb176a32770ee8",
+      "architecture": "Functional",
+      "input_shapes": [
+        [
+          null,
+          50,
+          37
+        ]
+      ]
+    },
+    {
+      "path": "src/models/assessment_models/side_37feat/EZ_Bar_Curls_best.keras",
+      "bytes": 674459,
+      "sha256": "04e9c958c66c57b4d9fcfe2c3d3d11399b6d1e82bb4378c0788cc28685779e86",
+      "architecture": "Functional",
+      "input_shapes": [
+        [
+          null,
+          50,
+          37
+        ]
+      ]
+    },
+    {
+      "path": "src/models/assessment_models/side_37feat/Hummer_curls_best.keras",
+      "bytes": 674465,
+      "sha256": "53840d267275dce951def535127f4381f735ff21ca58b3a6e46019c74bebb61d",
+      "architecture": "Functional",
+      "input_shapes": [
+        [
+          null,
+          50,
+          37
+        ]
+      ]
+    },
+    {
+      "path": "src/models/assessment_models/side_37feat/Inclined_Dumbbell_Bench_Press_best.keras",
+      "bytes": 674482,
+      "sha256": "04a4d35315bb7022c0d22ef84c09ac4a6f1b58c5ff1be1522b9bb7526391d785",
+      "architecture": "Functional",
+      "input_shapes": [
+        [
+          null,
+          50,
+          37
+        ]
+      ]
+    },
+    {
+      "path": "src/models/assessment_models/side_37feat/Lateral_Raises_best.keras",
+      "bytes": 674467,
+      "sha256": "ece9a3b0753c244acaad3edea45d2534c548e2856d837e4bc3790b4759a7f925",
+      "architecture": "Functional",
+      "input_shapes": [
+        [
+          null,
+          50,
+          37
+        ]
+      ]
+    },
+    {
+      "path": "src/models/assessment_models/side_37feat/Overhead_Triceps_Extension_best.keras",
+      "bytes": 674479,
+      "sha256": "0f74709e0f67c061914011d1b09720f3e401fdac254dc8e0e22e87a5d8f5e1b3",
+      "architecture": "Functional",
+      "input_shapes": [
+        [
+          null,
+          50,
+          37
+        ]
+      ]
+    },
+    {
+      "path": "src/models/assessment_models/side_37feat/Rows_best.keras",
+      "bytes": 674457,
+      "sha256": "d11ccd41e07d3f4a42e77ef582caadd5056e73a16ad005c93508a434223a1b8f",
+      "architecture": "Functional",
+      "input_shapes": [
+        [
+          null,
+          50,
+          37
+        ]
+      ]
+    },
+    {
+      "path": "src/models/assessment_models/side_37feat/Seated_biceps_curls_best.keras",
+      "bytes": 674478,
+      "sha256": "bb533f4aa29873f3ed14df3d4fee018091077b663023ccbdfb54a7972da1ce03",
+      "architecture": "Functional",
+      "input_shapes": [
+        [
+          null,
+          50,
+          37
+        ]
+      ]
+    },
+    {
+      "path": "src/models/assessment_models/side_37feat/Shrugs_best.keras",
+      "bytes": 674465,
+      "sha256": "2606e33bd1884923cb4bcf7ed4808076c34eb3df791edd1b9ecb28ae386e7a6f",
+      "architecture": "Functional",
+      "input_shapes": [
+        [
+          null,
+          50,
+          37
+        ]
+      ]
+    },
+    {
+      "path": "src/models/assessment_models/side_37feat/Standing_Dumbbell_Front_Raises_best.keras",
+      "bytes": 674489,
+      "sha256": "6aea9748377c44f648c116bd9073e9cfd190b719e1562b40201954f768eb38d9",
+      "architecture": "Functional",
+      "input_shapes": [
+        [
+          null,
+          50,
+          37
+        ]
+      ]
+    },
+    {
+      "path": "src/models/assessment_models/side_37feat/Triceps_Kickbacks_best.keras",
+      "bytes": 674476,
+      "sha256": "0455d2616b527faf02a495433dcae1ff5b6f800beaf9ff6db8316fa6a6fd17f5",
+      "architecture": "Functional",
+      "input_shapes": [
+        [
+          null,
+          50,
+          37
+        ]
+      ]
+    },
+    {
+      "path": "src/models/assessment_models/side_37feat/Weighted_Sqauts_best.keras",
+      "bytes": 674474,
+      "sha256": "093849e6798feb76f9553505bbde686b375cc44463f8a42bbfd6ebfd8dc90ba1",
+      "architecture": "Functional",
+      "input_shapes": [
+        [
+          null,
+          50,
+          37
+        ]
+      ]
+    },
+    {
+      "path": "src/models/exercise_reognition_models/front_view.keras",
+      "bytes": 12253074,
+      "sha256": "1c587ef611aefb061a11b19bc90320e9672f1ad75d7ac259432568a246a2d11e",
+      "architecture": "Sequential",
+      "input_shapes": [
+        [
+          null,
+          1850
+        ]
+      ]
+    },
+    {
+      "path": "src/models/exercise_reognition_models/side_view.keras",
+      "bytes": 13403540,
+      "sha256": "3a09b47d8060945bedfbb1eb9f1410e1cf42392fc80ca56cb537487b5e18cf2b",
+      "architecture": "Sequential",
+      "input_shapes": [
+        [
+          null,
+          1850
+        ]
+      ]
+    }
+  ],
+  "assessment_metadata_count": 30,
+  "upstream_reported_assessment_mae": {
+    "mean": 4.51854457060496,
+    "minimum": 2.4517858028411865,
+    "maximum": 7.012499809265137
+  },
+  "pose_assets": [],
+  "dataset_video_count": 0,
+  "independent_accuracy": null,
+  "independent_latency": null,
+  "limitations": "Static inspection only. Upstream metrics are not independently reproduced. No dataset or license grant bundled.",
+  "commit_provenance": "Recorded from git rev-parse HEAD before removal of the task-owned clone metadata to reduce disk usage.",
+  "original_pipeline_attempts": [
+    {
+      "result": "failed before inference",
+      "error": "ModuleNotFoundError: No module named numpy",
+      "phase": "before dependency installation"
+    },
+    {
+      "result": "failed before inference",
+      "error": "ModuleNotFoundError: No module named pandas",
+      "phase": "after minimal core installation"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "frontend_tests_passed": 43,
+  "targeted_api_tests_passed": 6,
+  "production_build": "passed",
+  "browser_classifier_fixture": "recorded barbell biceps curl window",
+  "browser_max_logit_difference": 2.3245811462402344e-06,
+  "lite_landmarks": 33,
+  "heavy_landmarks": 33,
+  "cached_model_identity": true,
+  "static_uploaded_video_count": 0,
+  "static_calibration": "rejected",
+  "coverage_variations": 86,
+  "recognition_classes": 22,
+  "limitations": [
+    "No broad labeled gym-camera benchmark",
+    "Personal webcam capture not exercised",
+    "Wrist movements and hip adduction unsupported",
+    "Recognition may abstain"
+  ],
+  "ai_coach_upload": "passed",
+  "post_set_coaching": "passed",
+  "source_switch_reset": "passed",
+  "visible_footage_picker": "browser verified: camera to video auto-switch and selected filename",
+  "dropzone": "implemented; shared validation tested; native drag not automated",
+  "simple_set_feedback": "passed: observed issue and action; qualified positive feedback gated on four clear reps",
+  "automatic_upload_calibration": "passed: cached recorded curl, static/empty/occluded sequences, browser automatic static-MP4 completion",
+  "minor_visibility_feedback": "passed: 9/129 regression preserves measured rep summary",
+  "supplied_mov_browser_check": "automatic completion; zero complete measured reps in test run; recording feedback displayed"
+}

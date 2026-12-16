@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: flexai
+    runtime: docker
+    plan: 0.5c-512mb
+    region: ohio
+    numInstances: 1
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/health
+    autoDeployTrigger: off
+    disk:
+      name: flexai-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: FLEXAI_DATA_DIR
+        value: /var/data/flexai
+      - key: AUTO_CREATE_DB
+        value: "false"
+      - key: COOKIE_SECURE
+        value: "true"

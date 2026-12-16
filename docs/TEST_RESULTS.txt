@@ -1,0 +1,13 @@
+Final verification
+------------------
+pytest backend/tests -q: 45 passed; 1 non-failing Starlette/AnyIO deprecation warning.
+node --test frontend/components/rep-engine.test.mjs: 8 passed, 0 failed.
+npm run typecheck / tsc --noEmit: passed.
+npm run build: passed; optional webpack cache ENOSPC warnings during final build.
+alembic upgrade head: passed, including rerun on initialized SQLite.
+pip check: no broken requirements.
+Live HTTP integration through Next.js proxy: 11 checks passed; test account removed.
+Coach coverage runner: 20 questions, 4 responses with corpus citations, citation membership valid.
+Browser UI / screenshots / real camera inference / real video accuracy / M2 FPS: NOT VERIFIED.
+Original upstream inference: NOT COMPLETED; startup blocked on missing dependencies.
+No classification or form-assessment accuracy benchmark is asserted.

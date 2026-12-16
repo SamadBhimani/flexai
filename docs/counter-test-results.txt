@@ -1,0 +1,58 @@
+TAP version 13
+# Subtest: angle respects frame aspect ratio
+ok 1 - angle respects frame aspect ratio
+  ---
+  duration_ms: 0.425625
+  type: 'test'
+  ...
+# Subtest: complete curl cycle counts once
+ok 2 - complete curl cycle counts once
+  ---
+  duration_ms: 0.581167
+  type: 'test'
+  ...
+# Subtest: static pose never counts
+ok 3 - static pose never counts
+  ---
+  duration_ms: 0.118084
+  type: 'test'
+  ...
+# Subtest: low visibility cannot count
+ok 4 - low visibility cannot count
+  ---
+  duration_ms: 0.050125
+  type: 'test'
+  ...
+# Subtest: occlusion breaks cycle continuity
+ok 5 - occlusion breaks cycle continuity
+  ---
+  duration_ms: 0.283541
+  type: 'test'
+  ...
+# Subtest: lateral raise uses inverted thresholds
+ok 6 - lateral raise uses inverted thresholds
+  ---
+  duration_ms: 0.05975
+  type: 'test'
+  ...
+# Subtest: noisy middle angles do not count
+ok 7 - noisy middle angles do not count
+  ---
+  duration_ms: 0.110417
+  type: 'test'
+  ...
+# Subtest: missing landmarks are rejected
+ok 8 - missing landmarks are rejected
+  ---
+  duration_ms: 0.084916
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 43.852834
